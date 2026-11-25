@@ -139,3 +139,5 @@ docs/               ROADMAP.md, DATASETS.md, LITERATURE_SURVEY.md
 - `docs/paper/ResaleIQ_IEEE_Paper.docx` + `.pdf` (4 pages, IEEE conference format, US Letter, two columns, Times 10 pt), made by `docs/paper/make_paper.js` (docx npm). The PDF is exported from Microsoft Word.
 - Contents: RQ1 replication (XGBoost R² 0.921 vs DT 0.864), RQ2 temporal test (8% under-pricing), 2026 models (2W 12.4%, cars 8.4%, CarWale 11.3%), RQ3 EV vs petrol (−12.0 vs −6.3 %/yr, p = 0.001), the 1990–2026 tax history and its ablation (no gain), and deployment. 28 references.
 - Author emails are guessed as usn@msrit.edu: to be confirmed by the team.
+
+- 25 Nov 2026: Site started again on http://localhost:8000 (v2 model). Checked the home page loads.
