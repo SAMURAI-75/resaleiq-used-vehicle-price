@@ -148,3 +148,4 @@ docs/               ROADMAP.md, DATASETS.md, LITERATURE_SURVEY.md
 - The old `docs/report/ResaleIQ_Report.pdf` was not in the Ramaiah template, so it is replaced by `docs/report/ResaleIQ_AIML_Report.docx` + `.pdf` (21 pages, from the branded template: logo, certificate, declaration, sections 1-9, documentation, references, checklist).
 - Added the v2 tax-history work: dataset row in Table 2, a methodology bullet, new Section 7.7 with Figure 8 (tax 1990-2026) and Table 8 (v1 vs v2 accuracy); later tables and figures renumbered. PDF exported from Word.
 - Still placeholders: guide name, section, dates, individual contributions.
+- 1 Dec 2026: Report cover now says "V Semester, Section B" (all four members). PDF re-exported from Word.
