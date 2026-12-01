@@ -149,3 +149,4 @@ docs/               ROADMAP.md, DATASETS.md, LITERATURE_SURVEY.md
 - Added the v2 tax-history work: dataset row in Table 2, a methodology bullet, new Section 7.7 with Figure 8 (tax 1990-2026) and Table 8 (v1 vs v2 accuracy); later tables and figures renumbered. PDF exported from Word.
 - Still placeholders: guide name, section, dates, individual contributions.
 - 1 Dec 2026: Report cover now says "V Semester, Section B" (all four members). PDF re-exported from Word.
+- 1 Dec 2026: Showed the datasets (sizes, sources, sample rows) in chat.
