@@ -141,3 +141,5 @@ docs/               ROADMAP.md, DATASETS.md, LITERATURE_SURVEY.md
 - Author emails are guessed as usn@msrit.edu: to be confirmed by the team.
 
 - 25 Nov 2026: Site started again on http://localhost:8000 (v2 model). Checked the home page loads.
+
+- 1 Dec 2026: Site started on http://localhost:8001 (port 8000 is used by the PE Project server). Shared the report PDF and IEEE paper PDF.
